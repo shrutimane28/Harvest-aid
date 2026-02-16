@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Index Page</title>
+
+    <!-- Importing the latest version of Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.3.0/css/all.min.css">
+    <link rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@200;300;500;700;800&display=swap">
+    <style>
+        body {
+            font-family: 'Poppins', sans-serif;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            min-height: 100vh;
+            background-color: #f9f8faf4;
+        }
+
+        .logo {
+            padding-top: 50px;
+            font-size: 50px;
+            text-align: Top-center;
+        }
+
+        .logo b {
+            color: #06c1b1;
+        }
+
+        .para {
+            text-align: center;
+            font-size: 48px;
+            margin-bottom: 40px;
+        }
+
+        .log {
+            display: flex;
+            gap: 20px;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+
+        .log a {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 20px;
+            background: #06c1ae;
+            padding: 12px 30px;
+            text-decoration: none;
+            font-weight: 500;
+            color: #fff;
+            border-radius: 8px;
+            transition: 0.3s;
+        }
+
+        .log a:hover {
+            background: #0e7f7b;
+            transform: scale(1.05);
+        }
+
+        .log a i {
+            margin-right: 8px;
+        }
+
+        @media only screen and (max-width: 768px) {
+            .logo {
+                font-size: 50px;
+                padding: 30px 0;
+            }
+
+            .para {
+                font-size: 30px;
+            }
+
+            .log a {
+                font-size: 18px;
+                padding: 10px 20px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <p class="logo"> Welcome to <b>HARVEST AID</b></p>
+    <p class="para"> Login as</p>
+    <div class="log">
+        <a href="Signup.java"><i class="fa-solid fa-user" aria-label="User"></i> User</a>
+        <a href="admin/signup.php"><i class="fa-solid fa-user-shield" aria-label="Admin"></i> Admin</a>
+        <a href="delivery/deliverysignup.php" id="delivery"><i class="fa-solid fa-moped" aria-label="Delivery"></i>
+            Delivery</a>
+    </div>
+</body>
+
+</html>
